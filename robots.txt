@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://maxhar-lgtm.github.io/vergessene-wahrheit/sitemap.xml
+Sitemap: https://maxhar-lgtm.github.io/vergessene-wahrheit/piel-serena/sitemap.xml
